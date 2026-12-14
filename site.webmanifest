@@ -1,0 +1,14 @@
+{
+  "name": "میرزآقا — فروشگاه اینترنتی",
+  "short_name": "میرزآقا",
+  "description": "بازار آنلاین میرزآقا؛ از دیجیتال تا صنایع دستی، با ضمانت اصالت و ارسال سریع به سراسر ایران.",
+  "start_url": "/mirzaagha/",
+  "display": "standalone",
+  "background_color": "#fbf7f0",
+  "theme_color": "#2f4a9b",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/mirzaagha/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

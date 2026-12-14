@@ -1,0 +1,18 @@
+User-Agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /cart
+Disallow: /account
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+Disallow: /forgot
+Disallow: /wishlist
+Disallow: /compare
+Disallow: /search
+
+User-Agent: Googlebot
+Allow: /
+
+Host: https://mirzaagha.ir
+Sitemap: https://mirzaagha.ir/sitemap.xml
